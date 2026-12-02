@@ -4,7 +4,7 @@ Repositório público onde registro as decisões de arquitetura que tomo ao long
 
 ## Projeto-âncora
 
-Mini-plataforma B2B de pedidos. As decisões registradas aqui serão, em sua maioria, sobre esse projeto.
+Mini-plataforma de ingressos com fila virtual ([docs/00-projeto-ancora.md](docs/00-projeto-ancora.md)). As decisões registradas aqui serão, em sua maioria, sobre esse projeto.
 
 ## Stack de referência
 
